@@ -4,7 +4,7 @@ I’m a Computer Science student at FINKI, focused on developing strong programm
 ## 🚀 Quick Links:
 | 🖥️ Portfolio | 📄 CV |
 | :--- | :--- |
-| [![Portfolio](https://img.shields.io/badge/Live_Demo-Check_it_out!-556B2F?style=for-the-badge&logo=vercel&logoColor=white)](https://bojandulevski.vercel.app) | [![Download CV](https://img.shields.io/badge/Download_CV-JPG-4A5D23?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://raw.githubusercontent.com/BojanDulevski/WebPortfolio/master/cv%20(2).jpg)
+| [![Portfolio](https://img.shields.io/badge/Live_Demo-Check_it_out!-556B2F?style=for-the-badge&logo=vercel&logoColor=white)](https://bojandulevski.vercel.app) | [![Download CV](https://img.shields.io/badge/Download_CV-PDF-4A5D23?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://raw.githubusercontent.com/BojanDulevski/WebPortfolio/master/Bojan_Dulevski_CV.pdf)
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/bojan.duleski/) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bojan-dulevski-53711a321/)
